@@ -21,8 +21,9 @@ python3 main.py
 ```
 
 That writes `entry.png` (1024x1024 PNG, well under 1 MiB) to
-`/output/entry.png` when that directory is available, and always
-beside the script as `./entry.png`. Python 3 with Pillow, no network.
+`/output/entry.png`. Python 3, no network; with Pillow it renders the
+scene from code, without Pillow it copies the bundled `entry.png`
+render (identical picture) to `/output/entry.png`.
 The scene is rendered at 2048x2048 and downscaled for clean edges,
 fully deterministic: same bytes on every run.
 
